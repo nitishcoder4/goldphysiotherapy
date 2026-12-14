@@ -1,0 +1,130 @@
+{
+  "html_pages": 84,
+  "changed_html_pages": [
+    "about.html",
+    "blog/cupping-therapy-explained.html",
+    "blog/cupping-therapy-for-gym-enthusiasts.html",
+    "blog/importance-of-workout-recovery.html",
+    "blog/preparing-for-your-first-physiotherapy-appointment.html",
+    "contact.html",
+    "gallery.html",
+    "index.html",
+    "services/cupping.html",
+    "services/exercise-therapy.html",
+    "services/manual-therapy.html",
+    "services/movement.html",
+    "services/sports-injury.html"
+  ],
+  "local_references_checked": 5305,
+  "static_errors": [],
+  "gallery_photos": 22,
+  "clinic_photos": 10,
+  "responsive_image_files": 30,
+  "pages_with_clinic_images": {
+    "about.html": 6,
+    "blog/cupping-therapy-explained.html": 1,
+    "blog/cupping-therapy-for-gym-enthusiasts.html": 1,
+    "blog/importance-of-workout-recovery.html": 1,
+    "blog/preparing-for-your-first-physiotherapy-appointment.html": 1,
+    "contact.html": 1,
+    "gallery.html": 11,
+    "index.html": 6,
+    "services/cupping.html": 1,
+    "services/exercise-therapy.html": 1,
+    "services/manual-therapy.html": 1,
+    "services/movement.html": 1,
+    "services/sports-injury.html": 1
+  },
+  "browser_checks": [
+    {
+      "device": "desktop",
+      "page": "index.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 6
+    },
+    {
+      "device": "desktop",
+      "page": "about.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 6
+    },
+    {
+      "device": "desktop",
+      "page": "gallery.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 11
+    },
+    {
+      "device": "desktop",
+      "page": "contact.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 1
+    },
+    {
+      "device": "desktop",
+      "page": "services/cupping.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 1
+    },
+    {
+      "device": "desktop",
+      "page": "blog/cupping-therapy-explained.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 1
+    },
+    {
+      "device": "mobile",
+      "page": "index.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 6
+    },
+    {
+      "device": "mobile",
+      "page": "about.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 6
+    },
+    {
+      "device": "mobile",
+      "page": "gallery.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 11
+    },
+    {
+      "device": "mobile",
+      "page": "contact.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 1
+    },
+    {
+      "device": "mobile",
+      "page": "services/cupping.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 1
+    },
+    {
+      "device": "mobile",
+      "page": "blog/cupping-therapy-explained.html",
+      "broken": [],
+      "overflow": false,
+      "facility": 1
+    }
+  ],
+  "limitations": [
+    "Chromium in-memory previews used because URL navigation is blocked by environment; responsive srcset paths checked statically.",
+    "No external messages sent, no hosting deployment, clinical review pending."
+  ],
+  "generator_clinic_figures_verified": 4,
+  "gallery_anchor_targets_verified": true
+}

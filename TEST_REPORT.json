@@ -1,0 +1,46 @@
+{
+  "pages": 44,
+  "local_link_and_asset_references_checked": 2347,
+  "original_logo_identical": true,
+  "tests": [
+    {
+      "test": "Hero logo, real photo, seven slide controls and links",
+      "status": "PASS"
+    },
+    {
+      "test": "Hindi/English toggle (persistence not tested)",
+      "status": "PASS"
+    },
+    {
+      "test": "Gallery 12 photos and keyboard-close lightbox",
+      "status": "PASS"
+    },
+    {
+      "test": "Service directory filters and search",
+      "status": "PASS"
+    },
+    {
+      "test": "Booking validation, home visit and correct WhatsApp URL (simulated handoff)",
+      "status": "PASS"
+    },
+    {
+      "test": "All 44 pages desktop, one H1, no overflow, logo loaded",
+      "status": "PASS (earlier run before mobile timeout)"
+    },
+    {
+      "test": "Mobile navigation and hero photo",
+      "status": "PASS"
+    },
+    {
+      "test": "All 44 pages mobile, one H1, no overflow, logo loaded",
+      "status": "PASS"
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "Chromium in-memory preview: local media embedded as data URLs because normal navigation is blocked. Responsive srcset paths checked statically; actual network loading and storage persistence not tested.",
+    "No external service called; WhatsApp URL was captured in a test stub.",
+    "No patient login, database or automated WhatsApp API.",
+    "No formal clinical, legal, accessibility or security audit."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "article_pages": 40,
+  "english_article_words": 8010,
+  "cover_dimensions": "1200 x 630",
+  "covers": 40,
+  "local_link_and_asset_references": 5168,
+  "share_url_checks": 240,
+  "doctor_profiles": 40,
+  "draft_noindex_checks": 40,
+  "publication_gate": "passed (isolated simulated approval, removed afterwards)",
+  "actual_clinical_approvals": 0,
+  "live_external_sharing": "not tested",
+  "browser_tests": [
+    "desktop list, search, category filter, empty state, reset, language, cover and no overflow",
+    "desktop 3 article layouts, photos, doctor profile, copy-link fallback (stub), cancel draft share and no overflow",
+    "mobile list, search, category filter, empty state, reset, language, cover and no overflow",
+    "mobile 3 article layouts, photos, doctor profile, copy-link fallback (stub), cancel draft share and no overflow"
+  ],
+  "browser_errors": [],
+  "browser_method": "Chromium in-memory rendering with local CSS/JS/images embedded; actual XAMPP/hosting and external sharing not tested"
+}
